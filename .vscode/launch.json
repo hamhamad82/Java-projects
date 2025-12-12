@@ -1,0 +1,251 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "BooksOptionPane",
+      "request": "launch",
+      "mainClass": "BooksOptionPane",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "BooksApp",
+      "request": "launch",
+      "mainClass": "BooksApp",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "TextAreaWithButton",
+      "request": "launch",
+      "mainClass": "TextAreaWithButton",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "ScrollableTextArea",
+      "request": "launch",
+      "mainClass": "ScrollableTextArea",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "WrappedTextArea",
+      "request": "launch",
+      "mainClass": "WrappedTextArea",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "SimpleTextArea",
+      "request": "launch",
+      "mainClass": "SimpleTextArea",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "ProgrammingIfall2025",
+      "request": "launch",
+      "mainClass": "ProgrammingIfall2025",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "project3",
+      "request": "launch",
+      "mainClass": "staircase.project3",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "ReadFileWithScanner",
+      "request": "launch",
+      "mainClass": "ReadFileWithScanner",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "InputDialogExample",
+      "request": "launch",
+      "mainClass": "InputDialogExample",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "DialogExample",
+      "request": "launch",
+      "mainClass": "DialogExample",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "ToyBoxButtons",
+      "request": "launch",
+      "mainClass": "ToyBoxButtons",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "DialogWithParent",
+      "request": "launch",
+      "mainClass": "DialogWithParent",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "LibraryManagementSimpleGUI",
+      "request": "launch",
+      "mainClass": "LibraryManagementSimpleGUI",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "LibraryManagement",
+      "request": "launch",
+      "mainClass": "LibraryManagement",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "ReadFileWithScanner",
+      "request": "launch",
+      "mainClass": "ReadFileWithScanner",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "ReadTextFile",
+      "request": "launch",
+      "mainClass": "ReadTextFile",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "assignment",
+      "request": "launch",
+      "mainClass": "assignment",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "practical",
+      "request": "launch",
+      "mainClass": "practical",
+      "projectName": "Java projects_36267a62"
+    },
+    {
+      "type": "java",
+      "name": "assignment",
+      "request": "launch",
+      "mainClass": "assignment",
+      "projectName": "Java projects_aa01afb6"
+    },
+    {
+      "type": "java",
+      "name": "assignment",
+      "request": "launch",
+      "mainClass": "assignment",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "Staircase",
+      "request": "launch",
+      "mainClass": "staircase.Staircase",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "staircase",
+      "request": "launch",
+      "mainClass": "hello.staircase",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "Staircase",
+      "request": "launch",
+      "mainClass": "hello.Staircase",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "hello",
+      "request": "launch",
+      "mainClass": "hello.hello",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "type": "java",
+      "name": "java",
+      "request": "launch",
+      "mainClass": "java",
+      "projectName": "Java projects_18a1cabf"
+    },
+    {
+      "name": "(gdb) Launch",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "enter program name, for example ${workspaceFolder}/a.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "/path/to/gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        },
+        {
+          "description": "Set Disassembly Flavor to Intel",
+          "text": "-gdb-set disassembly-flavor intel",
+          "ignoreFailures": true
+        }
+      ]
+    },
+    {
+      "name": "(gdb) Attach",
+      "type": "cppdbg",
+      "request": "attach",
+      "program": "enter program name, for example ${workspaceFolder}/a.exe",
+      "MIMode": "gdb",
+      "miDebuggerPath": "/path/to/gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        },
+        {
+          "description": "Set Disassembly Flavor to Intel",
+          "text": "-gdb-set disassembly-flavor intel",
+          "ignoreFailures": true
+        }
+      ]
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "d:/Java projects",
+      "program": "d:/Java projects/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
